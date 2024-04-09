@@ -21,7 +21,9 @@ Fred's Cybersecurity Wiki is a community-driven platform, and we welcome contrib
 ### Stay Updated
 Don't miss out on the latest updates and additions to Fred's Cybersecurity Wiki. Follow us on social media and subscribe to our newsletter to stay informed about new challenges, tutorials, and community events.
 
-###Start Exploring
+### Start Exploring
 Ready to dive into the world of cybersecurity? Start exploring Fred's Cybersecurity Wiki today and embark on a journey of learning, discovery, and empowerment. Together, let's build a safer and more secure cyberspace for everyone.
 
 # Writeups
+[HackTheBox machines](https://github.com/flucasd7/Ethical-Hacking/tree/main/Machines/HackTheBox)
+[VulnHub Machines](https://github.com/flucasd7/Ethical-Hacking/tree/main/Machines/VulnHub)
